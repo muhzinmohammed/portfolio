@@ -4,8 +4,9 @@ import { GradientText } from '../ui/GradientText';
 import { AnimatedButton } from '../ui/AnimatedButton';
 import gsap from 'gsap';
 import personalInfo from '../../data/personalInfo.json';
-import FaultyTerminal from '../ui/FaultyTerminal';
+import ColorBends from '../background/ColorBends';
 import './Hero.css';
+import ProfileCard from '../../../@/components/ProfileCard';
 
 const TypewriterText = ({ text, speed = 50 }) => {
   const [displayedText, setDisplayedText] = useState('');
@@ -59,52 +60,21 @@ export const Hero = () => {
     <section className="hero">
       {/* Faulty Terminal Background */}
       <div className="hero-background">
-        <div style={{ width: '100%', height: '100%', position: 'relative' }}>
-          <FaultyTerminal
-            scale={1.5}
-            gridMul={[2, 1]}
-            digitSize={1.2}
-            timeScale={1}
-            pause={false}
-            scanlineIntensity={1}
-            glitchAmount={1}
-            flickerAmount={1}
-            noiseAmp={1}
-            chromaticAberration={0}
-            dither={0}
-            curvature={0}
-            tint="#a7ef9e"
-            mouseReact={true}
-            mouseStrength={0.5}
-            pageLoadAnimation={false}
-            brightness={1}
-          />
-        </div>
-      </div>
-
-      {/* Floating Orbs */}
-      {[...Array(5)].map((_, i) => (
-        <motion.div
-          key={i}
-          className="hero-orb"
-          style={{
-            width: `${100 + i * 50}px`,
-            height: `${100 + i * 50}px`,
-            left: `${20 + i * 15}%`,
-            top: `${10 + i * 20}%`,
-          }}
-          animate={{
-            y: [0, -30, 0],
-            x: [0, 20, 0],
-            scale: [1, 1.2, 1],
-          }}
-          transition={{
-            duration: 5 + i,
-            repeat: Infinity,
-            ease: 'easeInOut',
-          }}
+      {/* <div style={{ width: '100%', height: 600, position: 'relative' }}> */}
+        <ColorBends
+          colors={[]}
+          rotation={0}
+          speed={0.2}
+          scale={1}
+          frequency={1}
+          warpStrength={1}
+          mouseInfluence={1}
+          parallax={0.5}
+          noise={0.1}
+          // transparent
         />
-      ))}
+      {/* </div> */}
+      </div>
 
       <div className="hero-content">
         <motion.div
@@ -132,6 +102,21 @@ export const Hero = () => {
             />
           </p>
 
+          <ProfileCard
+            name=""
+            title=""
+            handle="javicodes"
+            status="Online"
+            contactText="Contact Me"
+            avatarUrl="../src/assets/photo.jpg"
+            grainUrl="../src/assets/react.svg"
+            innerGradient={"linear-gradient(135deg, #6EE7FF 0%, #A78BFA 50%, #FF7CE5 100%)"}
+            behindGlowEnabled={false}
+            showUserInfo={true}
+            enableTilt={true}
+            enableMobileTilt={false}
+            onContactClick={() => console.log('Contact clicked')}
+          />
           <motion.p
             className="hero-description"
             initial={{ opacity: 0 }}
@@ -165,8 +150,6 @@ export const Hero = () => {
               Get In Touch
             </AnimatedButton>
           </motion.div>
-        </motion.div>
-
         {/* Scroll Indicator */}
         <motion.div
           className="hero-scroll-indicator"
@@ -186,6 +169,7 @@ export const Hero = () => {
               d="M19 14l-7 7m0 0l-7-7m7 7V3"
             />
           </svg>
+        </motion.div>
         </motion.div>
       </div>
     </section>

@@ -76,11 +76,11 @@
 }
 
 .navbar-link:hover {
-  color: #a7ef9e;
+  color: #ffffff;
 }
 
 .navbar-link-active {
-  color: #a7ef9e;
+  color: #40c900;
 }
 
 .navbar-indicator {
@@ -89,7 +89,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background-color: #a7ef9e;
+  background-color: #ffffff;
 }
 
 .navbar-resume-button {
@@ -113,7 +113,7 @@
 }
 
 .navbar-mobile-button:hover {
-  color: #a7ef9e;
+  color: #ffffff;
 }
 
 .navbar-mobile-icon {
@@ -158,8 +158,8 @@
 }
 
 .navbar-mobile-link-active {
-  background-color: rgba(167, 239, 158, 0.2);
-  color: #a7ef9e;
+  background-color: rgba(16, 187, 0, 0.2);
+  color: #ffffff;
 }
 
 .navbar-mobile-resume {

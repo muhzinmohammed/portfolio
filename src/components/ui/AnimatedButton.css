@@ -11,8 +11,8 @@
 }
 
 .animated-button-primary {
-  background: linear-gradient(to right, #a7ef9e, #7dd87a);
-  color: black;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
 }
 
 .animated-button-primary:hover {
