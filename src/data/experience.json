@@ -1,0 +1,54 @@
+{
+  "experience": [
+    {
+      "id": 1,
+      "company": "Healthcare Startup",
+      "position": "App Development Intern",
+      "duration": "Aug 2025 – Present",
+      "location": "Remote",
+      "description": "Contributing to development of healthcare-focused mobile application using React Native. Working on UI components, API integrations, and performance optimization in an agile team environment.",
+      "achievements": [
+        "Developing React Native components for healthcare mobile application",
+        "Implementing API integrations and data management solutions",
+        "Improving user experience and application performance",
+        "Testing and debugging on Android and iOS platforms",
+        "Collaborating in agile development team"
+      ],
+      "technologies": ["React Native", "JavaScript", "APIs", "Mobile Development", "Agile"],
+      "type": "internship",
+      "current": true
+    },
+    {
+      "id": 2,
+      "company": "Indian Institute of Technology (IIT-BHU)",
+      "position": "Research Intern",
+      "duration": "Jul 2025 – Present",
+      "location": "Varanasi, India",
+      "description": "Researching Remaining Useful Life (RUL) estimation of lithium-ion batteries using machine learning and deep learning techniques. Analyzing battery degradation patterns and optimizing life cycle estimation models.",
+      "achievements": [
+        "Implementing machine learning and deep learning models for battery RUL estimation",
+        "Analyzing battery degradation patterns and life cycle data",
+        "Optimizing estimation algorithms for improved accuracy",
+        "Contributing to research publications and documentation"
+      ],
+      "technologies": ["Machine Learning", "Deep Learning", "Python", "Data Analysis", "Research"],
+      "type": "research",
+      "current": true
+    },
+    {
+      "id": 3,
+      "company": "Invite Invitations",
+      "position": "Content Creator",
+      "duration": "Nov 2023 – Dec 2023",
+      "location": "Kollam, Kerala, India",
+      "description": "Part-time content creation role creating engaging content for digital invitations and event management services.",
+      "achievements": [
+        "Created engaging content for digital invitations",
+        "Contributed to event management content strategy"
+      ],
+      "technologies": ["Content Creation", "Digital Design"],
+      "type": "part-time",
+      "current": false
+    }
+  ]
+}

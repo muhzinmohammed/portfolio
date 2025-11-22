@@ -1,0 +1,60 @@
+{
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        { "name": "Python", "level": 85, "icon": "🐍" },
+        { "name": "Java", "level": 80, "icon": "☕" },
+        { "name": "JavaScript", "level": 90, "icon": "📜" },
+        { "name": "C", "level": 75, "icon": "⚙️" },
+        { "name": "HTML", "level": 95, "icon": "🌐" },
+        { "name": "CSS", "level": 90, "icon": "🎨" },
+        { "name": "SQL", "level": 85, "icon": "🗄️" },
+        { "name": "Git", "level": 90, "icon": "📦" }
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "ReactJS", "level": 90, "icon": "⚛️" },
+        { "name": "React Native", "level": 85, "icon": "📱" },
+        { "name": "HTML/CSS", "level": 95, "icon": "🎨" }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Node.js", "level": 85, "icon": "🟢" },
+        { "name": "Express.js", "level": 85, "icon": "🚂" },
+        { "name": "REST APIs", "level": 90, "icon": "🔌" }
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        { "name": "MongoDB", "level": 85, "icon": "🍃" },
+        { "name": "PostgreSQL", "level": 80, "icon": "🐘" },
+        { "name": "MySQL", "level": 80, "icon": "🗄️" }
+      ]
+    },
+    {
+      "category": "Tools & Technologies",
+      "items": [
+        { "name": "Supabase", "level": 75, "icon": "⚡" },
+        { "name": "OpenCV", "level": 70, "icon": "👁️" },
+        { "name": "Git/Version Control", "level": 90, "icon": "📦" },
+        { "name": "Machine Learning", "level": 75, "icon": "🤖" }
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        { "name": "Leadership", "level": 90, "icon": "👥" },
+        { "name": "Problem Solving", "level": 95, "icon": "🧩" },
+        { "name": "Independent Learning", "level": 95, "icon": "📚" },
+        { "name": "Agile Methodology", "level": 85, "icon": "🔄" },
+        { "name": "Team Collaboration", "level": 90, "icon": "🤝" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "pgAgent",
+      "description": "Enhanced pgAgent with advanced job scheduling algorithms and feature improvements for smarter and more flexible job management",
+      "longDescription": "An open-source collaboration project with IITM Pravartak Technologies Foundation. Enhanced the pgAgent job scheduling system with advanced algorithms, improving scheduling flexibility and management efficiency. Contributed to core functionality improvements and feature enhancements.",
+      "image": "/images/pgagent.jpg",
+      "technologies": ["PostgreSQL", "Python", "Job Scheduling", "Database Management", "Open Source"],
+      "impact": "Improved job scheduling flexibility and management efficiency for enterprise applications",
+      "link": null,
+      "github": "https://github.com/muhzin-mohammed/pgAgent",
+      "featured": true,
+      "category": "Backend",
+      "caseStudyPoints": [
+        "Challenge: Enhancing existing job scheduling system with advanced algorithms",
+        "Solution: Implemented improved scheduling algorithms and feature enhancements",
+        "Result: Increased scheduling flexibility and management efficiency",
+        "Collaboration: Worked with IITM Pravartak Technologies Foundation"
+      ],
+      "collaborators": "IITM Pravartak Technologies Foundation"
+    },
+    {
+      "id": 2,
+      "title": "Theeta",
+      "description": "A sleek React Native app that lets you discover nearby restaurants, check their ratings and details, and make instant reservations—all in one place",
+      "longDescription": "Theeta is a comprehensive restaurant discovery and reservation mobile application built with React Native. Users can discover nearby restaurants, view ratings and reviews, check detailed information, and make instant reservations seamlessly. The app provides a complete dining experience solution in one intuitive interface.",
+      "image": "/images/theeta.jpg",
+      "technologies": ["React Native", "APIs", "Location Services", "Rating System", "Mobile Development"],
+      "impact": "Streamlined restaurant discovery and booking process for users",
+      "link": null,
+      "github": "https://github.com/muhzin-mohammed/Theeta",
+      "featured": true,
+      "category": "Mobile Development",
+      "caseStudyPoints": [
+        "Challenge: Creating seamless restaurant discovery and reservation experience",
+        "Solution: Built React Native app with location services and real-time booking",
+        "Result: One-app solution for restaurant discovery and reservations",
+        "Features: Nearby discovery, ratings, reviews, instant reservations"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JustCross",
+      "description": "A web platform that provides real-time railway gate status and nearby crossing information, reducing waiting times for commuters",
+      "longDescription": "JustCross is a real-time railway gate status platform built with React.js, Node.js, and MongoDB. The platform provides live updates on railway gate status and nearby crossing information, helping commuters reduce waiting times and plan their routes more efficiently. Features include real-time status updates, location tracking, and nearby crossing information.",
+      "image": "/images/justcross.jpg",
+      "technologies": ["React.js", "Node.js", "MongoDB", "Real-time APIs", "Location Services"],
+      "impact": "Significantly reduces user waiting times at railway crossings",
+      "link": null,
+      "github": "https://github.com/muhzin-mohammed/JustCross",
+      "featured": false,
+      "category": "Full-Stack Web Development",
+      "caseStudyPoints": [
+        "Challenge: Providing real-time railway gate status information",
+        "Solution: Built full-stack platform with real-time updates and location services",
+        "Result: Reduced waiting times for commuters at railway crossings",
+        "Tech Stack: React.js frontend, Node.js backend, MongoDB database"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "HabitStack",
+      "description": "A simple and intuitive web application designed to help users track their daily habits and achieve their goals",
+      "longDescription": "HabitStack is a full-stack web application built with React.js, Node.js, Express.js, and MongoDB. The app helps users track their daily habits, monitor progress, and achieve their goals through an intuitive interface. Features include habit tracking, progress visualization, goal setting, and achievement monitoring.",
+      "image": "/images/habitstack.jpg",
+      "technologies": ["React.js", "Node.js", "Express.js", "MongoDB", "Full-Stack"],
+      "impact": "Helps users build and maintain productive daily habits",
+      "link": null,
+      "github": "https://github.com/muhzin-mohammed/HabitStack",
+      "featured": false,
+      "category": "Full-Stack Web Development",
+      "caseStudyPoints": [
+        "Challenge: Creating an intuitive habit tracking experience",
+        "Solution: Built full-stack application with progress visualization",
+        "Result: User-friendly platform for daily habit tracking and goal achievement",
+        "Use Cases: Productivity, wellness, self-improvement"
+      ]
+    }
+  ]
+}

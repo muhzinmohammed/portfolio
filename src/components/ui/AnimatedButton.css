@@ -1,0 +1,53 @@
+.animated-button {
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 18px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.animated-button-primary {
+  background: linear-gradient(to right, #a7ef9e, #7dd87a);
+  color: black;
+}
+
+.animated-button-primary:hover {
+  box-shadow: 0 0 30px rgba(167, 239, 158, 0.4);
+}
+
+.animated-button-secondary {
+  background: linear-gradient(to right, #60a5fa, #3b82f6);
+  color: white;
+}
+
+.animated-button-secondary:hover {
+  box-shadow: 0 0 30px rgba(96, 165, 250, 0.4);
+}
+
+.animated-button-outline {
+  border: 2px solid #a7ef9e;
+  color: #a7ef9e;
+  background: transparent;
+}
+
+.animated-button-outline:hover {
+  background: #a7ef9e;
+  color: black;
+}
+
+.animated-button-content {
+  position: relative;
+  z-index: 10;
+}
+
+.animated-button-overlay {
+  position: absolute;
+  inset: 0;
+  background: white;
+  opacity: 0;
+}
+

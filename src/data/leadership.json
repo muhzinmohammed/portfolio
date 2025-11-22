@@ -1,0 +1,37 @@
+{
+  "leadership": [
+    {
+      "id": 1,
+      "organization": "FOSS CELL TKMCE",
+      "role": "Program Coordination Head",
+      "duration": "2023 - Present",
+      "description": "Leading program coordination for Free and Open Source Software Cell at TKM College of Engineering. Driving open-source initiatives and community engagement.",
+      "achievements": [
+        "Led event planning and execution for FOSS Month",
+        "Coordinated 10+ open-source initiatives and workshops",
+        "Drove participation of 150+ students in FOSS activities",
+        "Collaborated with technical organizations and communities",
+        "Executed workshops and tech talks",
+        "Improved member engagement by 60%"
+      ],
+      "impact": "Significant community impact through open-source advocacy and education",
+      "type": "leadership"
+    },
+    {
+      "id": 2,
+      "organization": "TinkerHub TKMCE",
+      "role": "Design Team Member",
+      "duration": "2023 - Present",
+      "description": "Member of the design team creating visual content and branding for tech events and workshops.",
+      "achievements": [
+        "Designed branding for 5+ tech-related events",
+        "Created workshop materials and presentations",
+        "Developed social media campaign designs",
+        "Contributed to event visual identity"
+      ],
+      "impact": "Enhanced visual communication and branding for tech community events",
+      "type": "design"
+    }
+  ]
+}
+

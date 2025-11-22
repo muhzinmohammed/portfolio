@@ -1,0 +1,54 @@
+.resume-button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  border: none;
+  cursor: pointer;
+}
+
+.resume-button-primary {
+  background: linear-gradient(to right, #a7ef9e, #7dd87a);
+  color: black;
+}
+
+.resume-button-primary:hover {
+  box-shadow: 0 0 30px rgba(167, 239, 158, 0.4);
+}
+
+.resume-button-outline {
+  border: 2px solid #a7ef9e;
+  color: #a7ef9e;
+  background: transparent;
+}
+
+.resume-button-outline:hover {
+  background: #a7ef9e;
+  color: black;
+}
+
+.resume-button-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resume-button-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.resume-button-overlay {
+  position: absolute;
+  inset: 0;
+  background: white;
+  opacity: 0;
+}
+

@@ -1,0 +1,37 @@
+{
+  "education": [
+    {
+      "id": 1,
+      "institution": "TKM College of Engineering",
+      "location": "Kollam, Kerala, India",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "duration": "2022 - 2026",
+      "status": "Currently pursuing (3rd/4th year)",
+      "coursework": [
+        "Data Structures and Algorithms",
+        "Operating Systems",
+        "Discrete Mathematics",
+        "Database Management Systems",
+        "Computer Networks",
+        "Software Engineering"
+      ],
+      "type": "university"
+    },
+    {
+      "id": 2,
+      "institution": "Sacred Heart Public School",
+      "location": "Kilimala, Changanacherry, Kerala, India",
+      "degree": "CBSE 12th in Computer Science",
+      "duration": "2020 - 2022",
+      "status": "Completed",
+      "coursework": [
+        "Fundamentals of Programming",
+        "Python Programming",
+        "Database Management Systems",
+        "Computer Networks"
+      ],
+      "type": "high-school"
+    }
+  ]
+}
+

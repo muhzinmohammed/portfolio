@@ -1,0 +1,118 @@
+.cursor-trail-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+.cursor-trail-point {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(167, 239, 158, 0.3);
+  filter: blur(4px);
+}
+
+.cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid rgba(167, 239, 158, 0.5);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+}
+
+.cursor-main {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  box-shadow: 0 0 20px rgba(167, 239, 158, 0.5);
+}
+
+.cursor-default {
+  background: linear-gradient(to right, #a7ef9e, #7dd87a);
+}
+
+.cursor-link {
+  background: linear-gradient(to right, #a7ef9e, #7dd87a);
+}
+
+.cursor-button {
+  background: linear-gradient(to right, #60a5fa, #3b82f6);
+}
+
+.cursor-text {
+  background: linear-gradient(to right, #a7ef9e, #c4f5be);
+}
+
+.cursor-pulse-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid #a7ef9e;
+}
+
+.cursor-label {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10000;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.cursor-label.cursor-link {
+  background: linear-gradient(to right, #a7ef9e, #7dd87a);
+}
+
+.cursor-label.cursor-button {
+  background: linear-gradient(to right, #60a5fa, #3b82f6);
+}
+
+.cursor-label.cursor-text {
+  background: linear-gradient(to right, #a7ef9e, #c4f5be);
+}
+
+.cursor-label-arrow {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid;
+}
+
+.cursor-label-arrow-link {
+  border-top-color: #a7ef9e;
+}
+
+.cursor-label-arrow-button {
+  border-top-color: #60a5fa;
+}
+
+.cursor-label-arrow-text {
+  border-top-color: #c4f5be;
+}
+
